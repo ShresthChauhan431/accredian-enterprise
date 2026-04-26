@@ -1,11 +1,11 @@
 # Accredian Enterprise — Landing Page Clone
 
-Live Demo: https://your-vercel-url.vercel.app
+Live Demo: [https://my_assignment_url](https://accredian-enterprise-green.vercel.app/)
 
 ## Setup Instructions
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/accredian-enterprise.git
+git clone https://github.com/ShresthChauhan431/accredian-enterprise.git
 cd accredian-enterprise
 npm install
 npm run dev
